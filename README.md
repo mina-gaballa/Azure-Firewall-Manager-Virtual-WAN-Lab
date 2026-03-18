@@ -45,16 +45,13 @@ In this lab, I implemented a secure hub-and-spoke network architecture using:
 ## 🖼️ Screenshots
 
 ### 🔹 Azure Firewall Security Configuration
-
-![Azure Firewall](azure-firewall-security-configuration.png)
+[![Azure Firewall](azure-firewall-security-configuration.PNG)](./azure-firewall-security-configuration.PNG)
 
 ### 🔹 Azure Resources Overview
-
-![Resources](azure-resource-manager-overview.png)
+[![Resources](azure-resource-manager-overview.PNG)](./azure-resource-manager-overview.PNG)
 
 ### 🔹 Virtual Machine RDP Access
-
-![RDP](azure-vm-rdp-connection.png)
+[![RDP](azure-vm-rdp-connection.PNG)](./azure-vm-rdp-connection.PNG)
 
 ---
 
@@ -75,9 +72,8 @@ New-AzResourceGroupDeployment `
 
 ## 📁 ARM Templates
 
-* Deployment Template → centralindia-firewallmanager.json  
-* Parameters File → centralindia-firewallmanager.parameters.json 
-
+- 🔹 [Deployment Template](./centralindia-firewallmanager.json)  
+- 🔹 [Parameters File](./centralindia-firewallmanager.parameters.json)  
 ---
 
 ## 💡 Key Learnings
